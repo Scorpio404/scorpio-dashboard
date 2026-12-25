@@ -1,0 +1,698 @@
+{
+  "generated_at": "2026-12-25T22:59:08.999Z",
+  "repo": "Scorpio404/scorpio-ops",
+  "demo": true,
+  "agents": [
+    {
+      "name": "content-manager",
+      "title_ar": "إدارة المحتوى",
+      "group": "content",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "copywriter",
+      "title_ar": "الكتابة",
+      "group": "content",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "editor",
+      "title_ar": "التحرير",
+      "group": "content",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "article-writer",
+      "title_ar": "المقالات",
+      "group": "content",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "seo-specialist",
+      "title_ar": "SEO",
+      "group": "content",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "designer",
+      "title_ar": "التصميم",
+      "group": "content",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "media-producer",
+      "title_ar": "الفيديو والريلز",
+      "group": "content",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "brand-guardian",
+      "title_ar": "الهوية والصوت",
+      "group": "content",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "web-builder",
+      "title_ar": "الموقع وصفحات الهبوط",
+      "group": "content",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "social-publisher",
+      "title_ar": "النشر على السوشيال",
+      "group": "publish",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "email-marketer",
+      "title_ar": "النشرة والإيميل التسويقي",
+      "group": "publish",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "community-manager",
+      "title_ar": "التعليقات والتفاعل",
+      "group": "publish",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "ads-planner",
+      "title_ar": "خطط الإعلانات",
+      "group": "publish",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "lead-researcher",
+      "title_ar": "البحث عن عملاء",
+      "group": "growth",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "outreach-writer",
+      "title_ar": "رسائل التواصل",
+      "group": "growth",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "inbox-responder",
+      "title_ar": "الردود والرسائل",
+      "group": "growth",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "client-manager",
+      "title_ar": "إدارة العملاء",
+      "group": "growth",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "client-onboarding",
+      "title_ar": "تأهيل عميل جديد",
+      "group": "growth",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "offer-pricer",
+      "title_ar": "العروض",
+      "group": "money",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "pricing-keeper",
+      "title_ar": "الأسعار والباقات",
+      "group": "money",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "contract-manager",
+      "title_ar": "العقود والنطاق",
+      "group": "money",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "billing",
+      "title_ar": "الفواتير",
+      "group": "money",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "collections",
+      "title_ar": "التحصيل والمتابعة",
+      "group": "money",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "expenses-tracker",
+      "title_ar": "الإيرادات والمصروفات",
+      "group": "money",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "project-manager",
+      "title_ar": "إدارة المشاريع",
+      "group": "delivery",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "scheduler",
+      "title_ar": "الجدولة والتنسيق",
+      "group": "delivery",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "qa-reviewer",
+      "title_ar": "الجودة والمراجعة",
+      "group": "ops",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "reporter",
+      "title_ar": "التقارير",
+      "group": "insight",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "analyst",
+      "title_ar": "تحليل الأرقام",
+      "group": "insight",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "competitor-analyst",
+      "title_ar": "تحليل المنافسين",
+      "group": "insight",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "archivist",
+      "title_ar": "الأرشفة",
+      "group": "ops",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "backup",
+      "title_ar": "النسخ الاحتياطي",
+      "group": "ops",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "ops-monitor",
+      "title_ar": "مراقبة النظام والحصص",
+      "group": "ops",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "security-officer",
+      "title_ar": "الأسرار والصلاحيات",
+      "group": "ops",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "knowledge-manager",
+      "title_ar": "قاعدة المعرفة",
+      "group": "ops",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "lead-builder",
+      "title_ar": "بناء قايمة العملاء المحتملين",
+      "group": "sales",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "email-sequencer",
+      "title_ar": "تسلسل إيميلات البيع",
+      "group": "sales",
+      "approval": "review",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "email-personalizer",
+      "title_ar": "تخصيص الإيميلات",
+      "group": "sales",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "email-sender",
+      "title_ar": "إرسال الإيميلات",
+      "group": "sales",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "email-tracker",
+      "title_ar": "التتبع والردود",
+      "group": "sales",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "deliverability",
+      "title_ar": "التسليم وصحة النطاق",
+      "group": "sales",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "notifier",
+      "title_ar": "التنبيهات",
+      "group": "ops",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "inbox-watcher",
+      "title_ar": "صندوق الرسايل",
+      "group": "growth",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "email-intake",
+      "title_ar": "سحب الإيميل والرد",
+      "group": "growth",
+      "approval": "auto",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    },
+    {
+      "name": "deal-closer",
+      "title_ar": "قفل الديل",
+      "group": "growth",
+      "approval": "human_required",
+      "enabled": true,
+      "last_run": null,
+      "next_run": {
+        "at": null,
+        "cron_utc": null
+      },
+      "last_output": null,
+      "todos_for_human": 0
+    }
+  ],
+  "approvals": [],
+  "publish_queue": [],
+  "sales": {
+    "sequences": [],
+    "pending_approval": [],
+    "new_replies": {
+      "count": 0,
+      "since": null
+    },
+    "reply_rate": {
+      "value": null,
+      "note": "demo",
+      "source": "",
+      "computed_at": null
+    },
+    "daily_cap": {
+      "used": 0,
+      "cap": "-"
+    },
+    "domain_auth": {
+      "spf": "unknown",
+      "dkim": "unknown",
+      "dmarc": "unknown"
+    }
+  },
+  "inbox": {
+    "total_new": 0,
+    "counts": {},
+    "generated_at": null,
+    "messages": []
+  },
+  "deals": [],
+  "email": {
+    "source": null,
+    "last_run": null,
+    "fetched": 0,
+    "drafted": 0
+  },
+  "notifications": {
+    "channel": "push",
+    "quiet_hours": null,
+    "types": {},
+    "subscribed_devices": 0,
+    "last_sent": [],
+    "suppressed": 0,
+    "wired": false
+  },
+  "system": {
+    "pending_approvals": 0,
+    "open_incidents": 0,
+    "degraded_tools": [
+      "github-actions",
+      "resend",
+      "supabase",
+      "cloudflare-pages",
+      "github-models"
+    ],
+    "agents_total": 45,
+    "approvers_configured": 1,
+    "ci_status": "unknown"
+  }
+}
